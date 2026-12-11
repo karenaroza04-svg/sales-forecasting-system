@@ -133,4 +133,4 @@ Butuan City, Philippines
 
 Final Laboratory Project – Business Intelligence and Analytics
 
-**Instructor:** Paulo A. Duga, MSc
+**Instructor:** Paulo A. Duga, MSc.
